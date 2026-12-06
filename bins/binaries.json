@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generated": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
   "pqclean_ref": "master",
-  "github_run": "47485030387",
+  "github_run": "47612828750",
   "base_url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins",
   "binaries": {
     "android-arm64-v8a": {
@@ -32,9 +32,9 @@
       "size": 704736,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-x86/libpqc.so",
       "checksums": {
-        "md5": "43c99cb393546bf01b37defd7a40963c",
-        "sha256": "98b07bf4e85cb404bd8952de1832791358cec9b9375b27a287d1edddc3d23c0b",
-        "sha512": "ea709ca6a28c39e9fc494582c518e113a722940bc084195313748f4fa62e16c3ed9f5514cb880031c5f0dcef4c9d7285185cb11f604a09ffcbae78d4b0a05b09"
+        "md5": "4955d51214c6391c196f793ad4ba3199",
+        "sha256": "67350c37b041d43729f5201725c91e714acd5c2d92c75526975f544309484c10",
+        "sha512": "4c232124e356ee4b7a8c9b65682b52ed5cfd810b0218c5f9a1798c0116c407cc9cbeb7662ef0ae0be9f479c04b4cc8ff62402f0cd6c98221831fb9814d9f7f38"
       }
     }
 ,
@@ -51,12 +51,12 @@
 ,
     "linux-aarch64": {
       "filename": "libpqc.so",
-      "size": 577664,
+      "size": 577592,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-aarch64/libpqc.so",
       "checksums": {
-        "md5": "5138b672353c9b7edb23d5de77bd667b",
-        "sha256": "bb80c9ffc54648d93a38f3e19329ca368c9c50b92aafaf5081e00e90ed577f20",
-        "sha512": "e4fced1cbbf6006df4eb0f026940e6aab1bb33adb72cb8690bc0eae4935406efac4da0ada8facbfb768373ac21655f1cd2e9a5ebefe482c110bc9014495718e1"
+        "md5": "417fd49a99007c7f9c271fbddf613fdf",
+        "sha256": "75eae4bbf971ffbd065a123cd0e252d53da83c1d60932ebf264929cbb5529820",
+        "sha512": "ddc19bcd38a98c81e94a28f779b57ef78481ed6d020ba873c7ce5a782b61dc705152b2d210f548f8317c73cb3306fd1dba0c4356ca8b5e246c200f7669baed56"
       }
     }
 ,
@@ -65,9 +65,9 @@
       "size": 616888,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-x86_64/libpqc.so",
       "checksums": {
-        "md5": "46d14ef9b4b6d7b8339dd01570b56d14",
-        "sha256": "e6e4154fec1c04e8c7c7c681e451003eb75a83dde209965e6e92e9ab04991d38",
-        "sha512": "87a583e2ec007b7cf5c03f0659aecd37128200185a8ba31542f654ffcdc12fa7c14f9420eb840e72635dc7494488b5978ae806cf620d60d16f816d2202e6308a"
+        "md5": "ab9121408d539ecc5b8ac0c92eff10bd",
+        "sha256": "a5f5b589cf27ee43f720203fad9e14e8caf50889d4055de97b1287ed8ee44a04",
+        "sha512": "aa1c4b8aed8e35236fb6d7bd906c7bd34fb88dc30c3b6b7596c5d879a96b593f9dc376cd047251afe77c12a9343abdfbc3e0412131943e95839fc48e60328d24"
       }
     }
 ,
@@ -98,9 +98,9 @@
       "size": 338432,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x64/pqc.dll",
       "checksums": {
-        "md5": "b283a2f2731b7a4648035a4549409038",
-        "sha256": "c654e7fe3e64350f25224878b9eaa6de7cf1379a800efbb58a63c5c5274976ab",
-        "sha512": "2bd220bfdd2ac8b54b786ed6789f4b40ef20eb7d00a9e0facfda9d72a3ad08e92699d08f89126f5fbbe84419e01f9998a635e704bfe86a2fbb971b0f9463c031"
+        "md5": "26765d5f4033d06c6c2e2de003bb365a",
+        "sha256": "e27cc15bbfb9bf5518093904d915c28cdfb8ca8784679795d7aef63a92ee5292",
+        "sha512": "1ced1619145cb85cbad7caed5c593885bbf27c7dc5b3a13c6ffe705be708571485016591695542bf3b156d51a3f5b31bdd5420058da7be9e484989ecea34fe74"
       }
     }
 ,
@@ -109,9 +109,9 @@
       "size": 235008,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x86/pqc.dll",
       "checksums": {
-        "md5": "186fce8d7a4dbdc5b36c596ff0de439d",
-        "sha256": "026e57fdea1ef4dffa1659a710caf757f213df7ba1755ec231ad05f1190752d2",
-        "sha512": "b382a5c3f6c62ea4bab590a3f25439d94176638dcfffd7acc8f7fd483ab49951256785bd19703a2c17a7ccae88b4f3d14324d01730059f624d49a3c02f15e7df"
+        "md5": "c643a9fcd2aa6e2ee49dbc146c6a8f6d",
+        "sha256": "c2649eafa404c0c8c9e1170ee29c979f4caf6d39976ac873a1473c67dac46f01",
+        "sha512": "93d7f572185ea0a50002a58eed906e80a56b652bb41859dc8ca7014693410d2e754e055630c3e56ca3401109c823feb51f61dbaaa2beada11be13f3267f0f2ce"
       }
     }
 
