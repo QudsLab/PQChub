@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generated": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
   "pqclean_ref": "master",
-  "github_run": "48029438505",
+  "github_run": "48267085919",
   "base_url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins",
   "binaries": {
     "android-arm64-v8a": {
@@ -43,9 +43,9 @@
       "size": 680336,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-x86_64/libpqc.so",
       "checksums": {
-        "md5": "1c9493d65d910c678a5e473600aa9753",
-        "sha256": "d881c603b24ad4ac22f987e752c465c06ba204124d9c9b13b98274542b6f4faf",
-        "sha512": "eeff7fe4f804871b0b9e5309a76cde6d6e53fcb89c5a6fb7bc54422aa5761bcb7a22737042a9e74cbacc3a11427ec0882ffc77c2cdc1419401d45144a4c7750e"
+        "md5": "8dd82c4378c5f88526e91c64f8975ec3",
+        "sha256": "2b26c1d7268579a8ee774d8e7d9e1aebe842c588864b9f992eec4bfcd72e313c",
+        "sha512": "5a967bf0fe29428e892924fd85ea0357e35228c3887a006ce603d67a3a079e330655642400570ba54445f5294abef691fb20bbd9b3a287a369978a980b0d5c79"
       }
     }
 ,
@@ -98,9 +98,9 @@
       "size": 338432,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x64/pqc.dll",
       "checksums": {
-        "md5": "bc9ac02d44090fb1391e32aefbb0ab28",
-        "sha256": "0290e61b1c06db2e7937afc937be368a5d62a7be319e467dbf3b8f2397adf890",
-        "sha512": "d834a7c5e8cf3355932668ab580b8f8ee8a35c8643cb801a6d081f04c261a544f1c6f9d80ecdf886c16c21a15453e9b4b300e4dceb92887da26c7dc2c3de22c0"
+        "md5": "b4829f2022e0aea41b48d82e8028c0df",
+        "sha256": "97ebac6a13b11368aabf599a3209ff8ccf8e11e3a554848eae2db527dd8f10a0",
+        "sha512": "920db156d32f70bfe3050580fcd95d895c519de466724e4e5786da2c028238984cdde9cdd99b1a1e4295159bdd1ca311f194e1783100dae9f453a750346a85ec"
       }
     }
 ,
@@ -109,9 +109,9 @@
       "size": 235008,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x86/pqc.dll",
       "checksums": {
-        "md5": "79aa9e73dd7505df67502945fda22094",
-        "sha256": "2f46f1b28181ce2fcea394f5309bfedc35964cbbe68402b3d54b414a998e6d76",
-        "sha512": "b259912fab73605317252025ef455acd5860db85613a4775ee1893c3402faabc30ab9ff4ba811603639acfac359b0532da25e793001c903e16b5ee349ebd307c"
+        "md5": "aa52afef9a994b4cff726a434e148ded",
+        "sha256": "75edab8e96127c4b5977f74c9598b1a1a356f11aef43ac46a48dcc0a5e05a6fa",
+        "sha512": "695fd26c2a469a4aa1286f541174afda95c27c76788508b148c2f32edab104d321492cec4300ab394ccedb63aa8f435820f45b0d526e4246641b129ba5b2faf2"
       }
     }
 
