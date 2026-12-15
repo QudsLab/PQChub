@@ -2,17 +2,17 @@
   "version": "1.0.0",
   "generated": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
   "pqclean_ref": "master",
-  "github_run": "49281006268",
+  "github_run": "49608754297",
   "base_url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins",
   "binaries": {
     "android-arm64-v8a": {
       "filename": "libpqc.so",
-      "size": 585528,
+      "size": 585544,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-arm64-v8a/libpqc.so",
       "checksums": {
-        "md5": "ea0dc1e1c664d8ab847d784b75dd56d4",
-        "sha256": "ea2a4b122510d4b3bcde8b78a494706647214f9fb8d824c4c75ba57fcdc884f0",
-        "sha512": "5591dad1c210e0b7ffdc48660c7d09e9d80e161050febcb63e9d069d98eacd518bd979669e0d8cde4e204fbc7d79bc2c9fb0fe06bb0f65c04d230234182ac74c"
+        "md5": "b310d119d892714b5254bd6b71fc6074",
+        "sha256": "d50671bcb20af2dc1531837fecd3214e76875025b7453d09a1840bc1e797721f",
+        "sha512": "8757d911c556868d3250e58444a6a7352042f3cf1a87dfd322ec6c46fc1dad086dbe485fb6e4e39e91b2dbfdced284a3677b80a83c14d03cd00b63afcea832f3"
       }
     }
 ,
@@ -98,9 +98,9 @@
       "size": 338432,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x64/pqc.dll",
       "checksums": {
-        "md5": "23f28d50376d7f9e8ff6a35bd30e52c0",
-        "sha256": "1f918ed8ec485ffbd480e36a4e84b2c21aecd7565a63b69b5658834137b9c780",
-        "sha512": "30e201d85a3a080b08c2882659436dac8555a2a78b275ddf7f0ab84cdca3941c4122bcc01bc8432aa8248229d06b34569e82ed256c93c6fa4206361d0d79185a"
+        "md5": "0db985c9627c631ac33010a0ce847ace",
+        "sha256": "d351cf340e2530b5ad98273ae7ff7b472b32c5c3f80ab1ec6350c922532c97a2",
+        "sha512": "720335aa96acfa46646cb12fd10695deee62146a089aed17769f0e0792d35b304e391d096853d397d271555427196bc2d03f2610b14840d432a34f86c8cc1a6f"
       }
     }
 ,
@@ -109,9 +109,9 @@
       "size": 235008,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x86/pqc.dll",
       "checksums": {
-        "md5": "94eae94e2052388690d77df71cd573f8",
-        "sha256": "40a76fefacac316096e5943aa4bf15487c7476043052ba39ce1a86b7c44f9459",
-        "sha512": "ae71377a04d0b49e4c12e0362e40b35a928f478777df4639e98ccc002ea80bf89c242b19a76e4442fd0dc280ecf676331f87c6dae768ee5fc854d510376a968e"
+        "md5": "b3f17c61db6aa3a5c65e957715373cc8",
+        "sha256": "e9a9e485e962f8789ae0052deeb9e939a71bb0bcf7a7ccb47437e0ba466519be",
+        "sha512": "360e7f7674277d8466693332ffffb9686c7672fbbef1f05f78c088380b24f6c95acf3793c6439f89696656a0a71ff165addea245c620e7e1e2c5e792916999a0"
       }
     }
 
