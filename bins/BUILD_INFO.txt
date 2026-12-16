@@ -3,8 +3,8 @@ PQChub Binary Build Information
 
 Build Date: $(date -u)
 PQClean Reference: master
-GitHub Run ID: 49608754297
-GitHub Run Number: 443
+GitHub Run ID: 49778887185
+GitHub Run Number: 444
 Triggered by: schedule
 
 Successfully built platforms:
