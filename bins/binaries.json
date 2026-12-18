@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generated": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
   "pqclean_ref": "master",
-  "github_run": "49974648297",
+  "github_run": "50218700476",
   "base_url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins",
   "binaries": {
     "android-arm64-v8a": {
@@ -10,20 +10,20 @@
       "size": 585544,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-arm64-v8a/libpqc.so",
       "checksums": {
-        "md5": "b310d119d892714b5254bd6b71fc6074",
-        "sha256": "d50671bcb20af2dc1531837fecd3214e76875025b7453d09a1840bc1e797721f",
-        "sha512": "8757d911c556868d3250e58444a6a7352042f3cf1a87dfd322ec6c46fc1dad086dbe485fb6e4e39e91b2dbfdced284a3677b80a83c14d03cd00b63afcea832f3"
+        "md5": "f77d024b52d71cc719d9b27af11c48dd",
+        "sha256": "d620b98c4788ecef5f5652550f4caf26df1673d211f02933afd8f8486b43979a",
+        "sha512": "ebc5a43e1ee9199b2dcbc573c743e9756cdf7b47f416e9abf2b1ceba453883d264273eaa0725a436cf61cf1070c35479b96902bc1ea9908bff67c6244a95a1e3"
       }
     }
 ,
     "android-armeabi-v7a": {
       "filename": "libpqc.so",
-      "size": 624176,
+      "size": 624112,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-armeabi-v7a/libpqc.so",
       "checksums": {
-        "md5": "2e750bd0c8fcc85b302934640e773d73",
-        "sha256": "5b1a9a3e6cdb14cd5fcdf0caf18bacb219c98a0babc8269dec0d98f675002530",
-        "sha512": "2036a6bc00f1ae147830c57f1af71566dfa7d720860e8c8935292893e9f4b1189a801ce09e03d6b169813763b61deb8044f10d8decf6b14af620512816ce3025"
+        "md5": "c9f58a6767560839b33aa3ff96e0b9a5",
+        "sha256": "d87f3222c4b4c41f51745bf52b71f6a105212649246450b4428e9d3407df4882",
+        "sha512": "44773cea646d71bab4f79f9f82dc8fc16ecb5207d3653b4cb9fd2ed5a0a5dc737854c962e9b3917aab55f9e23d75c1393f42c8da1d11f1ec99467e157468a416"
       }
     }
 ,
@@ -32,9 +32,9 @@
       "size": 704736,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-x86/libpqc.so",
       "checksums": {
-        "md5": "4955d51214c6391c196f793ad4ba3199",
-        "sha256": "67350c37b041d43729f5201725c91e714acd5c2d92c75526975f544309484c10",
-        "sha512": "4c232124e356ee4b7a8c9b65682b52ed5cfd810b0218c5f9a1798c0116c407cc9cbeb7662ef0ae0be9f479c04b4cc8ff62402f0cd6c98221831fb9814d9f7f38"
+        "md5": "248abd7373201501894ce01c7fe33066",
+        "sha256": "f19ba834c5ebff64b7aa827fe473a8743a78a17902abad7c0ffe719a6ddd10f7",
+        "sha512": "dd0148a1f35aec517d38e153cc0a862190227b12d042b020d2d95d33a0da5d10c25dadb334ccb602dbaae8c7cf129eaca131d3cafa80eb9f08e9108b5bef7250"
       }
     }
 ,
@@ -43,9 +43,9 @@
       "size": 680336,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-x86_64/libpqc.so",
       "checksums": {
-        "md5": "b59c882f3debea3711bfc39e5549596f",
-        "sha256": "88b0afe9680f1489059703ddedb60d80ddbfa7e19e6452b499e427a9b649b0aa",
-        "sha512": "7e98aa9ee9e05cd902961cd061cdd1e8900ae4ca244aadff9a660b54a34817c25f8a5777b3ef8789d572d2899b5eb803938487f265b5c20c30f1970e70187d0e"
+        "md5": "8dd82c4378c5f88526e91c64f8975ec3",
+        "sha256": "2b26c1d7268579a8ee774d8e7d9e1aebe842c588864b9f992eec4bfcd72e313c",
+        "sha512": "5a967bf0fe29428e892924fd85ea0357e35228c3887a006ce603d67a3a079e330655642400570ba54445f5294abef691fb20bbd9b3a287a369978a980b0d5c79"
       }
     }
 ,
@@ -54,9 +54,9 @@
       "size": 577592,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-aarch64/libpqc.so",
       "checksums": {
-        "md5": "417fd49a99007c7f9c271fbddf613fdf",
-        "sha256": "75eae4bbf971ffbd065a123cd0e252d53da83c1d60932ebf264929cbb5529820",
-        "sha512": "ddc19bcd38a98c81e94a28f779b57ef78481ed6d020ba873c7ce5a782b61dc705152b2d210f548f8317c73cb3306fd1dba0c4356ca8b5e246c200f7669baed56"
+        "md5": "15db57b0f5ff72dd9b634d16166bd115",
+        "sha256": "a82f86d6835bfec1b7491c470a511d51849ee7c1d24fb61fefae92cc2559f246",
+        "sha512": "25bdbc9a8a0ff36fb8bf626f323396e799016c91df9da0ebbdb771b739f5dc82a6ddcaf94e2130774cb211117daa96331cb37566d2bd97209f0bd2a0a19ab5c0"
       }
     }
 ,
@@ -65,9 +65,9 @@
       "size": 616888,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-x86_64/libpqc.so",
       "checksums": {
-        "md5": "46d14ef9b4b6d7b8339dd01570b56d14",
-        "sha256": "e6e4154fec1c04e8c7c7c681e451003eb75a83dde209965e6e92e9ab04991d38",
-        "sha512": "87a583e2ec007b7cf5c03f0659aecd37128200185a8ba31542f654ffcdc12fa7c14f9420eb840e72635dc7494488b5978ae806cf620d60d16f816d2202e6308a"
+        "md5": "ab9121408d539ecc5b8ac0c92eff10bd",
+        "sha256": "a5f5b589cf27ee43f720203fad9e14e8caf50889d4055de97b1287ed8ee44a04",
+        "sha512": "aa1c4b8aed8e35236fb6d7bd906c7bd34fb88dc30c3b6b7596c5d879a96b593f9dc376cd047251afe77c12a9343abdfbc3e0412131943e95839fc48e60328d24"
       }
     }
 ,
@@ -98,9 +98,9 @@
       "size": 338432,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x64/pqc.dll",
       "checksums": {
-        "md5": "64d8c83e2d29c65583a263b94683f8f9",
-        "sha256": "98601269631dc6af095945ed328e8bf2c625f45c478e8e32013b52cd3454ff6c",
-        "sha512": "ee9c173c1063d59febdd34983f2a12622e0ebb7567103fc30fe2303e6b4fc9c5f5c4ba00d93c1c6e6972e4984d88fa8679a4de36227b91f3d7d85767e3f6fc76"
+        "md5": "08a2ae39119b5d2cfa098464cbd1a024",
+        "sha256": "ebf5f40a0998ad03aa99d4aa8e1d9e3b5b3c5c367d936cecc1a7d028b000b4fc",
+        "sha512": "fa30292070493604afe7b524e477c7688b234c4d71088653caee78b9bb41159d4b9de1a0f647fa7cc71873e40ec2ec4e578eaeb0aa05e79246a9a4f320d75c13"
       }
     }
 ,
@@ -109,9 +109,9 @@
       "size": 235008,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x86/pqc.dll",
       "checksums": {
-        "md5": "b1d5550948798eb97611ee2e94150c10",
-        "sha256": "21eca1880cfb9f63ae9a414967ced190f25df09719ce1c7ede44888334f12eb6",
-        "sha512": "7f2f0705bede10327e4003d67e32520bff1b72d8de7d41873d02ebf4effd72a771bbf54873c2a1481d065d26812c113d61ebe71d6a4a32a34b0648906f236bfc"
+        "md5": "6f660492972c2090a62420c8e2506270",
+        "sha256": "f54b5b939251a3071f93340def4c5036e005c5a5c589e2806015d2f250667011",
+        "sha512": "e808de0c1fbafbfb1e71ff066103755ab7ac19aaf40dd5978db939bc3b195184fc40794d05f0ff8380d8867d76ad8512df7cbc3dfade00fa69a99191500c1707"
       }
     }
 
