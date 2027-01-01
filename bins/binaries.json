@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "generated": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
   "pqclean_ref": "master",
-  "github_run": "52903322047",
+  "github_run": "53091495737",
   "base_url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins",
   "binaries": {
     "android-arm64-v8a": {
@@ -10,20 +10,20 @@
       "size": 585544,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-arm64-v8a/libpqc.so",
       "checksums": {
-        "md5": "f77d024b52d71cc719d9b27af11c48dd",
-        "sha256": "d620b98c4788ecef5f5652550f4caf26df1673d211f02933afd8f8486b43979a",
-        "sha512": "ebc5a43e1ee9199b2dcbc573c743e9756cdf7b47f416e9abf2b1ceba453883d264273eaa0725a436cf61cf1070c35479b96902bc1ea9908bff67c6244a95a1e3"
+        "md5": "95be516e6f93f726aeecdda41e13bb66",
+        "sha256": "ecc2a5b6050d1f3bec1465c270550964dc6014e5996122865b216b28f82211de",
+        "sha512": "817602d428e838c80c65fe721385170705766b40f745d98368f5cbee25b0c00593f2f86656913e935be01bfcb25dbdf1c53001a898b61673323b2430cdd841fd"
       }
     }
 ,
     "android-armeabi-v7a": {
       "filename": "libpqc.so",
-      "size": 624112,
+      "size": 624176,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-armeabi-v7a/libpqc.so",
       "checksums": {
-        "md5": "c9f58a6767560839b33aa3ff96e0b9a5",
-        "sha256": "d87f3222c4b4c41f51745bf52b71f6a105212649246450b4428e9d3407df4882",
-        "sha512": "44773cea646d71bab4f79f9f82dc8fc16ecb5207d3653b4cb9fd2ed5a0a5dc737854c962e9b3917aab55f9e23d75c1393f42c8da1d11f1ec99467e157468a416"
+        "md5": "3d6f8ab50f9c8cad62166152ac62e382",
+        "sha256": "95b7350644c9c6c34ed7fce466d6176f92c594bc19ea3582bd880b2456e2418a",
+        "sha512": "725f63829c1b8dcda02b12ef4af165cbab9dda73673d81d236045f45a4b61a2046cee4fd3ccdf9175f201606258e571b61d9e65e8e122821f3dfc0b6fa373883"
       }
     }
 ,
@@ -40,12 +40,12 @@
 ,
     "android-x86_64": {
       "filename": "libpqc.so",
-      "size": 680288,
+      "size": 680320,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/android-x86_64/libpqc.so",
       "checksums": {
-        "md5": "0d636ed41b1fecf84c4e317240a26ce2",
-        "sha256": "0049df489fc27707812ee14aa2f08bffb7f759dcda652b10b56f3db9d93b6c01",
-        "sha512": "a2203ecd92b523018c4a7222dd6160257c4ab7ff568233d788b4dacd975179825ba09708801a1909bd5fcef060f7d1391b1c997516e8478ac7791188aa14f3d1"
+        "md5": "9954ce32ae58d6ecd937ba1996ddc40c",
+        "sha256": "53b1a268ef6e92d35ea357123e568812c3d7a01f6d0f619d58ca2038ef995cce",
+        "sha512": "7581a20adb3997bd43de5db8dc7eb6bb4e6a5230178eae605c7a045d67bba8022426b3395063ad1b1ea79a76e2a769196cc11e960cc4eec5596a4977d81182c0"
       }
     }
 ,
@@ -54,9 +54,9 @@
       "size": 577592,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-aarch64/libpqc.so",
       "checksums": {
-        "md5": "479c0f33063b4a15d70f7ac639a003ac",
-        "sha256": "3997c4a9ecf19cdfa8e822b7880e47c93892c8655200af56c16e6df2b5ae1d95",
-        "sha512": "078274ae3a331b642c24b0da5763aa0aee2699a9e524de23ca44404e6e7e1b93fe5c81fe7a786f44af7da0b4336d06a5f94a947a892bd8b50bb85255eb796587"
+        "md5": "14e4e78e5b891b6eacad0fcfdbe8f993",
+        "sha256": "5d8ff8ffa25b99dd2d84d7580ea32fa7664656e4525880cc18b89a478dbfb7f8",
+        "sha512": "0c049616870d41544550a4db424ea79b54678ff96860c8b181e72ce839c5890ca8fb2577c437a0b14c79420c68c59b156a488734e64b45d6349aa0539ace1123"
       }
     }
 ,
@@ -65,9 +65,9 @@
       "size": 616888,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/linux-x86_64/libpqc.so",
       "checksums": {
-        "md5": "cd15cd39d909a7fb640e3afb8233ee98",
-        "sha256": "a52267c6d7583d404075668801e6b19b0eeb1620d01640de47375e5f9bd48a82",
-        "sha512": "bf5a0018a84beee4acaba2390a218c60315e3507507f1be1811f0fa6c3ee227bf420b6af1fc84e9badb0712caa066a8e2a701e70569390d27b4a94b2875b52a3"
+        "md5": "e79c14a660d78290cea5aa608e99f274",
+        "sha256": "a2507629b64e2e223fe1826dc3a0228f5399d17ecb782caecec8de378d70c8aa",
+        "sha512": "5ba95b89c683004a1229dfda29528eb6655536588211a88b3e7670291b66c99c52ce9b76120d011309b50eebb4d3f88a1d7c96adbf27c02cd984b00299f0502b"
       }
     }
 ,
@@ -98,9 +98,9 @@
       "size": 338432,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x64/pqc.dll",
       "checksums": {
-        "md5": "72fb8dcde87f181efec0d6d90a4f98d7",
-        "sha256": "f19d1247258ff1b1c0e112e2a5613ef971d532d813b0e02efd78405de254f4c1",
-        "sha512": "64268f0c3bbb758511fc37d8c15414af5d5140450531384af3961c6229e04c608053a8c07871218919641a5df43f36652afd76632fc3e87ac91dd056538b0fc6"
+        "md5": "27dad1a319fcddfc777cf1cf188ad5e8",
+        "sha256": "45863eeafa0e57e815b8b07105cd26a70fbf33b25097e6023bee994b1da5eabe",
+        "sha512": "385cc9b7a25c76374350c62a119b365f0f108baad0eb316309efca4a54bb4c5a40ce2c139c9b9b0a47ae962489b683a6025cde72a5fbc28baf678c2af4b1ca94"
       }
     }
 ,
@@ -109,9 +109,9 @@
       "size": 235008,
       "url": "https://github.com/QudsLab/PQChub/raw/refs/heads/main/bins/windows-x86/pqc.dll",
       "checksums": {
-        "md5": "e828d65a4539e189390d5398b845e76d",
-        "sha256": "91306626052ff08577714bdb21709631b73008f36d4a8327b9b286b964d53013",
-        "sha512": "e2b43bcae00bc84190e2817229a5d6aa163a81325262f512caa5d323b0c46ded6509f90ef7ba3212d27f83dbd234a0f0e466140ec583fff1e67222d6d606deae"
+        "md5": "29ce7f0d575df49bfe4f84d4de16c9e9",
+        "sha256": "80b15367325417014c1bd5e9b87502fc2ae8c329681b5907c689ad99c5f297fb",
+        "sha512": "52c148a8f3f0d9045a6de295ebe92a19d6d86b1baa72e3dc514390380e5e89fad966fd5415b5f837423ffe4a66b5dcfd3732206e1ec3d8c7d6dd4a330e0336ff"
       }
     }
 
